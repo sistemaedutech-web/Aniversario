@@ -1,0 +1,6 @@
+{
+  "name": "Niver EST",
+  "description": "Control panel of student birthdays and parent photo submissions for Escola Santa Teresinha",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
